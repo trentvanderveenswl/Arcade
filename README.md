@@ -1,4 +1,4 @@
-# Arcade - https://trentvanderveenswl.github.io/Arcade/
+# Arcade   https://trentvanderveenswl.github.io/Arcade/
 
 A responsive, self-contained browser arcade with four playable games:
 
